@@ -6,8 +6,57 @@
   **Design for Quality attributes:** Ensure scalability, manageability, modularity, extensibility and testability\
   **Optimize Performance:** Address bottlenecks caused by queue build-up through efficient resource utilization
 
- ## 2. Software Design
- ### 2.1 SOLID Principles
+
+
+## 2. Software Engineering
+Software Architecture focuses on the high-level structure of a system, including services, communication, scalability, security and reliability. Software Design focuses on the internal design of components using principles such as SOLID and Design Patterns
+
+### &emsp; 2.1 Software Architecture
+
+#### &emsp;&emsp; 2.1.1 Architecture Styles and Patterns
+
+##### &emsp;&emsp;&emsp; 2.1.1.1 Layered Architecture
+##### &emsp;&emsp;&emsp; 2.1.2.2 Microservices
+##### &emsp;&emsp;&emsp; 2.1.2.3 Event-Driven Architecture
+##### &emsp;&emsp;&emsp; 2.1.2.4 Service-Oriented Architecture
+##### &emsp;&emsp;&emsp; 2.1.2.5 Clean Architecture
+
+#### &emsp;&emsp; 2.1.2 System Architecture
+
+##### &emsp;&emsp;&emsp; 2.1.2.1 Service Boundaries
+##### &emsp;&emsp;&emsp; 2.1.2.2 API Design
+##### &emsp;&emsp;&emsp; 2.1.2.3 Service Communication
+##### &emsp;&emsp;&emsp; 2.1.2.4 Service Discovery
+##### &emsp;&emsp;&emsp; 2.1.2.5 API Gateway
+##### &emsp;&emsp;&emsp; 2.1.2.6 Caching
+&emsp;&emsp;&emsp;&emsp;&emsp; Brings data closer to its consumer so that its retrieval will be faster
+<table>
+  <tr>
+    <th></th>
+    <th>Reliability</th>
+    <th>Performance</th>
+  </tr>
+  <tr>
+    <td>Database</td>
+    <td>High</td>
+   <td>Good</td>
+  </tr>
+  
+  <tr>
+    <td>Cache</td>
+    <td>Poor</td>
+    <td>Excellent</td>
+  </tr>
+  
+</table>
+
+##### &emsp;&emsp;&emsp; 2.1.2.7 Messaging
+##### &emsp;&emsp;&emsp; 2.1.2.8 Logging and Monitoring
+##### &emsp;&emsp;&emsp; 2.1.2.9 Security
+
+### &emsp; 2.2 Software Design
+
+#### &emsp;&emsp; 2.2.1 SOLID principles
  &emsp; SOLID principles enable the design of flexible, maintainable and scalable software by promoting high cohesion, loosing coupling and dependency on abstractions rather than implementations.
 
  <table>
@@ -41,7 +90,7 @@
   </tr>
 </table>
 
-### 2.2 Design Patterns
+#### &emsp;&emsp; 2.2.2 Design Patterns
  &emsp; Design Patterns are proven software design solutions that help to solve recurring design problems. For example, Factory pattern simplifies object creation, Repository pattern abstracts data access, Facade pattern hides system complexity behind a simple interface, and Command Pattern encapsulates actions as objects for flexible execution. Together, they improve maintainability, scalability and loose coupling in enterprise applications.
 ## 1. Gen AI
 
