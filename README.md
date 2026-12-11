@@ -50,7 +50,71 @@ Software Architecture focuses on the high-level structure of a system, including
   
 </table>
 
+&emsp;&emsp;&emsp;&emsp;&emsp; **Cache Types** \
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 1. In-Memory, In-Process Cache: Existing libraries, can be easily implemented using static concurrent collection, great performance, size is limited to the process memory \
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 2. Distributed Cache: External product, data is stored in seperate process, provides interface for accessing the data, size virtually unlimited and auto nodes synching (not the best performance and stores primitive types)
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+
 ##### &emsp;&emsp;&emsp; 2.1.2.7 Messaging
+
+<table>
+  <tr>
+    <th></th>
+    <th>REST API</th>
+    <th>HTTP Push</th>   
+    <th>Queue</th>
+    <th>File and DB based</th>
+  </tr>
+  <tr>
+    <td>Performance</td>
+    <td>Very fast</td>
+   <td>Excellent</td>
+   <td>Not so good</td>
+   <td>Not so good</td>
+  </tr>
+  
+  <tr>
+    <td>Message Size</td>
+    <td>Same as HTTP limitations</td>
+   <td>Limited</td>
+   <td>Technically unlimited</td>
+   <td>Unlimited</td>
+  </tr>
+  
+  <tr>
+    <td>Execution Model</td>
+    <td>Request Response</td>
+   <td>Websocket Long Polling</td>
+   <td>Polling</td>
+   <td>Polling</td>
+  </tr>
+  
+  <tr>
+    <td>Feedback and Reliability</td>
+    <td>Immediate feedback</td>
+   <td>None</td>
+   <td>Very reliable</td>
+   <td>Very reliable</td>
+  </tr>
+  <tr>
+    <td>Complexity</td>
+    <td>Extremely easy</td>
+   <td>Extremely easy</td>
+   <td>Requires training and setup</td>
+   <td>Requires training and setup</td>
+  </tr>
+  
+  <tr>
+    <td>Useful For</td>
+    <td>Traditional web apps</td>
+   <td>Chat, Monitoring</td>
+   <td>Complex system with lots of data where order and reliability are top priority</td>
+   <td>Complex system with lots of data. Better use queues</td>
+  </tr>
+  
+</table>
+
+
 ##### &emsp;&emsp;&emsp; 2.1.2.8 Logging and Monitoring
 ##### &emsp;&emsp;&emsp; 2.1.2.9 Security
 
