@@ -1,5 +1,5 @@
 # SolutionArchitect
 
-## Gen AI
+## 1. Gen AI
 
-## Agents
+## 2. Agents
