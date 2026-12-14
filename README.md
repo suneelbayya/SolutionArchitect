@@ -31,6 +31,14 @@ Software Architecture focuses on the high-level structure of a system, including
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Micro frontends architecture patterns
 
 ##### &emsp;&emsp;&emsp; 2.1.2.3 Event-Driven Architecture
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; An "Event" represents a Fact, Change  or State Change that happens in a system and is always immutable. Unlike a request event, can be stored indefinitely and can be consumed multiple times by different services.
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Request-Response Vs Event Driven
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Synchronous Vs Asynchronous
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Inversion of Control
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Loose Coupling
+
+
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service-Oriented Architecture
 ##### &emsp;&emsp;&emsp; 2.1.2.5 Clean Architecture
 
@@ -47,7 +55,7 @@ API first a strategic architectural approach where APIs are treated as first cla
 ##### &emsp;&emsp;&emsp; 2.1.2.3 Service Communication
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service Discovery
 ##### &emsp;&emsp;&emsp; 2.1.2.5 API Gateway
-&emsp;&emsp;&emsp;&emsp;&emsp; Load balancers ensure high availability and efficient traffic distribution, while API Gateways provide cenralized API management, security and governance across enterprise applications\
+&emsp;&emsp;&emsp;&emsp;&emsp; Load balancers ensure high availability and efficient traffic distribution, while API Gateways provide cenralized API management, security and governance across enterprise applications
 
 https://github.com/suneelbayya/spring-reactive-gateways
 
