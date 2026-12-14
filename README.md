@@ -22,9 +22,13 @@ Software Architecture focuses on the high-level structure of a system, including
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Decomposition of Monolithic Application to Microservices\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Business Capability - Based Decomposition\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Subdomain-Based Decomposition (Domain-Driven Design)\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Migration of Monolithic Application to Microservices - Strangler Fig Pattern\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Migration of Monolithic Application to Microservices - Strangler Fig Pattern
 
-
+##### 2.1.2.2.1 Microservices - Principles and Best Practices
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Database per microservice principle\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; DRY (Dont Repeat Yourself) in Mircoservices and shared libraries\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Structured autonomy for development teams\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Micro frontends architecture patterns
 
 ##### &emsp;&emsp;&emsp; 2.1.2.3 Event-Driven Architecture
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service-Oriented Architecture
