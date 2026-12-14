@@ -36,7 +36,7 @@ Software Architecture focuses on the high-level structure of a system, including
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Request-Response Vs Event Driven\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Synchronous Vs Asynchronous\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Inversion of Control\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Loose Coupling\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Loose Coupling
 
 
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service-Oriented Architecture
