@@ -18,11 +18,11 @@ Software Architecture focuses on the high-level structure of a system, including
 ##### &emsp;&emsp;&emsp; 2.1.1.1 Layered Architecture
 ##### &emsp;&emsp;&emsp; 2.1.2.2 Microservices
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Microservices is an architecture in which various functionalities are implementated as seperate, loosely coupled services that interat with each other using standard, lightweight protocol. Microservices transform tightly coupled applications into independently deployable business capabilities, improving resilence, accelerating innovation and enabling cost effective scalability. (Note: These benefits depend on effective service boundaries, fault isolation, automation and operational governance)\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Core principles of Microservices boundaries are Cohesion, Single Responsibility and Loose coupling
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Decomposition of Monolithic Application to Microservices 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Business Capability - Based Decomposition
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Subdomain-Based Decomposition (Domain-Driven Design)
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Migration of Monolithic Application to Microservices - Strangler Fig Pattern
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Core principles of Microservices boundaries are Cohesion, Single Responsibility and Loose coupling\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Decomposition of Monolithic Application to Microservices\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Business Capability - Based Decomposition\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Subdomain-Based Decomposition (Domain-Driven Design)\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Migration of Monolithic Application to Microservices - Strangler Fig Pattern\
 
 
 
