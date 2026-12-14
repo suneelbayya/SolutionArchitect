@@ -17,6 +17,10 @@ Software Architecture focuses on the high-level structure of a system, including
 
 ##### &emsp;&emsp;&emsp; 2.1.1.1 Layered Architecture
 ##### &emsp;&emsp;&emsp; 2.1.2.2 Microservices
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Microservices is an architecture in which various functionalities are implementated as seperate, loosely coupled services that interat with each other using standard, lightweight protocol. Microservices transform tightly coupled applications into independently deployable business capabilities, improving resilence, accelerating innovation and enabling cost effective scalability. (Note: These benefits depend on effective service boundaries, fault isolation, automation and operational governance)\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Core principles of microservices boundaries are Cohesion, Single Responsibility and Loose coupling
+
+
 ##### &emsp;&emsp;&emsp; 2.1.2.3 Event-Driven Architecture
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service-Oriented Architecture
 ##### &emsp;&emsp;&emsp; 2.1.2.5 Clean Architecture
