@@ -25,6 +25,11 @@ Software Architecture focuses on the high-level structure of a system, including
 
 ##### &emsp;&emsp;&emsp; 2.1.2.1 Service Boundaries
 ##### &emsp;&emsp;&emsp; 2.1.2.2 API Design
+API first a strategic architectural approach where APIs are treated as first class citizens and developed before any other application code or user interfaces are written. Core design principles are -
+&emsp;&emsp;&emsp;&emsp; Design before implementation
+&emsp;&emsp;&emsp;&emsp; The APIs as a contract
+&emsp;&emsp;&emsp;&emsp; Parralel development
+&emsp;&emsp;&emsp;&emsp; Abstracted capabilities
 ##### &emsp;&emsp;&emsp; 2.1.2.3 Service Communication
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service Discovery
 ##### &emsp;&emsp;&emsp; 2.1.2.5 API Gateway
