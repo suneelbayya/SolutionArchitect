@@ -47,6 +47,7 @@ API first a strategic architectural approach where APIs are treated as first cla
 ##### &emsp;&emsp;&emsp; 2.1.2.3 Service Communication
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service Discovery
 ##### &emsp;&emsp;&emsp; 2.1.2.5 API Gateway
+&emsp;&emsp;&emsp;&emsp;&emsp; Load balancers ensure high availability and efficient traffic distribution, while API Gateways provide cenralized API management, security and governance across enterprise applications
 ##### &emsp;&emsp;&emsp; 2.1.2.6 Caching
 &emsp;&emsp;&emsp;&emsp;&emsp; Brings data closer to its consumer so that its retrieval will be faster
 <table>
