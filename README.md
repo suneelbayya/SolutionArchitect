@@ -24,7 +24,7 @@ Software Architecture focuses on the high-level structure of a system, including
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Subdomain-Based Decomposition (Domain-Driven Design)\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Migration of Monolithic Application to Microservices - Strangler Fig Pattern
 
-##### 2.1.2.2.1 Microservices - Principles and Best Practices
+##### &emsp;&emsp;&emsp;&emsp; 2.1.2.2.1 Microservices - Principles and Best Practices
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Database per microservice principle\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; DRY (Dont Repeat Yourself) in Mircoservices and shared libraries\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Structured autonomy for development teams\
