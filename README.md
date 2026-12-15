@@ -262,6 +262,43 @@ https://github.com/suneelbayya/spring-reactive-gateways
 &emsp;&emsp;&emsp; By default, when the application starts, all the beans are initialized and spring will create an instance of each bean. Instead of creating all beans upfront, we can specify lazy initialization by adding @Lazy annotation to a given a class. A bean will be initialized in the following cases (it is needed for dependency injection or it is explicitly requested)\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; spring.main.lazy-initialization = true (Lazy Initialization - Global configuration)
 ###### 4.1.2.2.4 Bean Scopes
+&emsp;&emsp;&emsp; Scope refers to the life cycle of a bean (How long does the bean live?, How many instances are created ?, How is bean shared)
+<table>
+ <tr>
+   <th>Scope</th>
+   <th>Description</th>
+ </tr>
+  <tr>
+    <td>Singleton</td>
+    <td>Create a single shared instance of the bean. Default scope</td>
+  </tr>
+    <tr>
+    <td>Prototype</td>
+    <td>Creates a new bean instance for each container request</td>
+  </tr>
+  <tr>
+    <td>Request</td>
+    <td>Scoped to a HTTP web request. Only used for web apps</td>
+  </tr> 
+  <tr>
+    <td>Session</td>
+    <td>Scoped to a HTTP session. Only used for web apps</td>
+  </tr>
+    <tr>
+    <td>application</td>
+    <td>Scoped to a web app servlet context. Only user for web apps</td>
+  </tr>
+  <tr>
+    <td>websocket</td>
+    <td>Scope to a web socket. Only used for web apps</td>
+  </tr> 
+  <tr>
+    <td></td>
+    <td>@Component\
+    @Scope(ConfigurableBeanFactory.SCOPE_PROTOTYPE)\
+    public class someclass{}</td>
+  </tr>
+</table>
 
 
 
