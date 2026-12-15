@@ -237,6 +237,11 @@ https://github.com/suneelbayya/Java8Features
 &emsp;&emsp;&emsp; @SpringBootConfiguration\
 &emsp;&emsp;&emsp; @EnableAutoConfiguration\
 &emsp;&emsp;&emsp; @ComponentScan - All classes in the package
+https://github.com/suneelbayya/shoppingcartservice
+https://github.com/suneelbayya/userservice
+https://github.com/suneelbayya/productservice
+https://github.com/suneelbayya/supplierservice
+https://github.com/suneelbayya/dashboardservice
 
 ##### 4.1.2.1 Spring Boot Features
 &emsp;&emsp;&emsp; Spring Boot Auto configuration looks at frameworks available on the CLASSPATH and existing configuration for the application. Based on these, Spring Boot provides basic configuration needed to configure the application with these frameworks. This is called Auto Configuration and it is done through spring-boot-autoconfigure.jar\
