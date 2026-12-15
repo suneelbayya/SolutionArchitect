@@ -316,6 +316,13 @@ https://github.com/suneelbayya/spring-reactive-gateways
 ### 5.4 Security Asserting Markup Language (SAML)
 &emsp;&emsp;&emsp; SAML is an open source standard xml based for exchanging authenticated and authorization data between two parties i.e. identity provider and service provider. SAML enables SSO.
 
+## 6. Cloud
+## 7. Deployment
+## 8. 
+### 8.1 RabbitMQ
+### 8.2 Kafka
+### 8.3 Camunda
+
 
 
 
