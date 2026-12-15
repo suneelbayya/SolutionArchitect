@@ -240,6 +240,24 @@ https://github.com/suneelbayya/spring-reactive-gateways
 &emsp;&emsp;&emsp; Spring Boot External Configuration - We can configure the spring boot application using application.properties or application.yaml. We can define custom application properties using @Configuration properties\
 &emsp;&emsp;&emsp; Spring Boot profiles allows us to have different configuration for different  environments. Used to configure resources - databases. queues and external services
 
+##### 4.1.2.1 Spring Boot Features
+&emsp;&emsp;&emsp; Injection
+<table>
+  <tr>
+    <td>Field Injection</td>
+    <td>Avoid field injection when possible, as it can lead to issues with testability, immutability and hidden dependencies</td>
+  </tr>
+    <tr>
+    <td>Setter Injection</td>
+    <td>Use setter injection for optional dependencies only and avoid it for mandatory dependencies</td>
+  </tr>
+  <tr>
+    <td>Constructor Injection</td>
+    <td>Use constructor injection for mandatory dependencies to ensure clear, immutable, and testable code</td>
+  </tr>
+</table>
+
+
 
 
 
