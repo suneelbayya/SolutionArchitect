@@ -228,6 +228,9 @@ https://github.com/suneelbayya/spring-reactive-gateways
 
 ### 4.1 Java
 #### 4.1.1 Java Versions
+
+https://github.com/suneelbayya/Java8Features
+
 #### 4.1.2 Spring framework
 #### 4.1.2 Spring Boot
 &emsp; Spring Boot provides a opinionated configuration through auto configuration. @SpringBootApplication contains three annotations -\
@@ -349,7 +352,9 @@ https://github.com/suneelbayya/spring-reactive-gateways
 &emsp;&emsp;&emsp; SAML is an open source standard xml based for exchanging authenticated and authorization data between two parties i.e. identity provider and service provider. SAML enables SSO.
 
 ## 6. Cloud
-## 7. Deployment
+### 6.1 Containers
+
+## 7. 
 ## 8. 
 ### 8.1 RabbitMQ
 &emsp;&emsp;&emsp; RabbitMQ is the open source implementation of Advanced Messaging Queuing Protocol (AMQP). It provides a robust and flexible messaging platform designed to onteroperate with other messaging systems. Rabbit MQ allows multiple connection channels inside a single TCP connection in order to remove the overhead of opening a large number of TCP connections to the message broker.
