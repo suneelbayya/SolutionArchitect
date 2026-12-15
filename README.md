@@ -321,6 +321,22 @@ https://github.com/suneelbayya/spring-reactive-gateways
 
  </table>
 
+ ##### 4.1.2.3 Spring Security
+ &emsp;&emsp;&emsp; Spring security defines a framework for security. Implemented using servlet filters in the background -
+ &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Basically, servlet filters are used to pre-process / post-process web requests. Servlet Filters can route web requests based pn security logic. Spring provides a bulk of security functionality with servlet filters
+ &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Using Spring security, we can do Authentication and Authorization through - In memory, JDBC, LDAP and Custom / Pluggable. Spring provides - 
+<table>
+
+ <tr>
+    <td>Declarative Security</td>
+    <td>Define application security constraints in configuration. Provides seperation of concerns between application code and security (All Java config : @Configuration)</td>
+  </tr>
+    <tr>
+    <td>Programmatic Security</td>
+    <td>Spring Security provides an API for custom application coding. Provides greater customization for specific app requirements</td>
+  </tr>
+
+ </table>
 ## 5. Security
 ### 5.1 HTTP Vs HTTPS
 &emsp;&emsp;&emsp; HTTP is vulnerable with Men In The Middle Attack (MITM)
