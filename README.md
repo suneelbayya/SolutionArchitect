@@ -44,10 +44,10 @@ Software Architecture focuses on the high-level structure of a system, including
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Reliable Delivery\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Anomaly detection or pattern recognition\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Pub Sub\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Fire and Forget\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Infinite streams of events\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Broadcasting\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Buffering
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Fire and Forget\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Infinite streams of events\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Broadcasting\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Buffering
 
 
 
