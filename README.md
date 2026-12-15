@@ -231,9 +231,15 @@ https://github.com/suneelbayya/spring-reactive-gateways
 #### 4.1.2 Spring framework
 #### 4.1.2 Spring Boot
 &emsp; Spring Boot provides a opinionated configuration through auto configuration. @SpringBootApplication contains three annotations -\
-&emsp;&emsp;&emsp; @SpringBootConfiguration
-&emsp;&emsp;&emsp; @EnableAutoConfiguration
+&emsp;&emsp;&emsp; @SpringBootConfiguration\
+&emsp;&emsp;&emsp; @EnableAutoConfiguration\
 &emsp;&emsp;&emsp; @ComponentScan - All classes in the package
+
+##### 4.1.2.1 Spring Boot Features
+&emsp;&emsp;&emsp; Spring Boot Auto configuration looks at frameworks available on the CLASSPATH and existing configuration for the application. Based on these, Spring Boot provides basic configuration needed to configure the application with these frameworks. This is called Auto Configuration and it is done through spring-boot-autoconfigure.jar\
+&emsp;&emsp;&emsp; Spring Boot External Configuration - We can configure the spring boot application using application.properties or application.yaml. We can define custom application properties using @Configuration properties
+&emsp;&emsp;&emsp; Spring Boot profiles allows us to have different configuration for different  environments. Used to configure resources - databases. queues and external services
+
 
 
 
