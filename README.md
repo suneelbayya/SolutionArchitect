@@ -319,6 +319,8 @@ https://github.com/suneelbayya/spring-reactive-gateways
     <td>Default implementation of JPA in springboot. A framework for persisting / saving java objects into DB. Hibernate handles all the low level SQL and  provides the Object-to-Relational Mapping (ORM)</td>
   </tr>
 
+ </table>
+
 ## 5. Security
 ### 5.1 HTTP Vs HTTPS
 &emsp;&emsp;&emsp; HTTP is vulnerable with Men In The Middle Attack (MITM)
