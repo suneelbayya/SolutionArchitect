@@ -222,10 +222,18 @@ https://github.com/suneelbayya/spring-reactive-gateways
 
 #### &emsp;&emsp; 2.2.2 Design Patterns
  &emsp; Design Patterns are proven software design solutions that help to solve recurring design problems. For example, Factory pattern simplifies object creation, Repository pattern abstracts data access, Facade pattern hides system complexity behind a simple interface, and Command Pattern encapsulates actions as objects for flexible execution. Together, they improve maintainability, scalability and loose coupling in enterprise applications.
-## 1. Gen AI
+## 3. Gen AI and Agentic AI
 
-## 2. Agents
+## 4. Programming Languages
 
-### 2.1 Agent loop (ReAct)
-<img width="360" height="375" alt="1_B-xl5kNgpnLld4_xmqJ1bw" src="https://github.com/user-attachments/assets/179d61a1-42b1-431f-a65c-c0e1164897cc" />
+### 4.1 Java
+#### 4.1.1 Java Versions
+#### 4.1.2 Spring framework
+#### 4.1.2 Spring Boot
+&emsp; Spring Boot provides a opinionated configuration through auto configuration. @SpringBootApplication contains three annotations -\
+&emsp;&emsp;&emsp; @SpringBootConfiguration
+&emsp;&emsp;&emsp; @EnableAutoConfiguration
+&emsp;&emsp;&emsp; @ComponentScan - All classes in the package
+
+
 
