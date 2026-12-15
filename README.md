@@ -299,8 +299,10 @@ https://github.com/suneelbayya/spring-reactive-gateways
     public class someclass{}</td>
   </tr>
 </table>
+
 ###### 4.1.2.2.5 Bean Lifecycle Methods
-&emsp;&emsp;&emsp; container started -> bean instantiation -> dependency injection -> internal spring processing -> your custom init method (@PostConstruct) -> Bean is ready to USE -> container shut down -> @PreDestroy -> Stop
+&emsp;&emsp;&emsp; container started -> bean instantiation -> dependency injection -> internal spring processing -> your custom init method (@PostConstruct) -> Bean is ready to USE -> container shut down -> @PreDestroy -> Stop\
+
 ###### 4.1.2.2.6 Java Config Bean
 &emsp;&emsp;&emsp; @Bean - to make an existing third party class available to spring framework (AWSS3Client)
 
