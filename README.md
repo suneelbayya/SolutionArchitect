@@ -259,8 +259,10 @@ https://github.com/suneelbayya/spring-reactive-gateways
 
 ###### 4.1.2.2.2 Qualifiers, Primary
 ###### 4.1.2.2.3 Lazy Initialization
-&emsp;&emsp;&emsp; By default, when the application starts, all the beans are initialized and spring will create an instance of each bean. Instead of creating all beans upfront, we can specify lazy initialization by adding @Lazy annotation to a given a class. A bean will be initialized in the following cases (it is needed for dependency injection or it is explicitly requested)
+&emsp;&emsp;&emsp; By default, when the application starts, all the beans are initialized and spring will create an instance of each bean. Instead of creating all beans upfront, we can specify lazy initialization by adding @Lazy annotation to a given a class. A bean will be initialized in the following cases (it is needed for dependency injection or it is explicitly requested)\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; spring.main.lazy-initialization = true (Lazy Initialization - Global configuration)
+###### 4.1.2.2.4 Bean Scopes
+
 
 
 
