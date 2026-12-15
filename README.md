@@ -306,14 +306,14 @@ https://github.com/suneelbayya/spring-reactive-gateways
 ###### 4.1.2.2.6 Java Config Bean
 &emsp;&emsp;&emsp; @Bean - to make an existing third party class available to spring framework (AWSS3Client)
 
-## 5.1 Security
-### 5.1.1 HTTP Vs HTTPS
+## 5. Security
+### 5.1 HTTP Vs HTTPS
 &emsp;&emsp;&emsp; HTTP is vulnerable with Men In The Middle Attack (MITM)
-### 5.1.2 JSON Web Token (JWT)
+### 5.2 JSON Web Token (JWT)
 &emsp;&emsp;&emsp; JWT is an open statndard that defines a compact and secure way of transmitting information between two parties. Session-based authentication maintains user authentication state on the server, whereas JWT based authentication uses signed tokens that services can validate independently. Sessions simplify centralized revocation, while JWTs support scalable, distributed authentication.
-### 5.1.3 OAuth
+### 5.3 OAuth
 &emsp;&emsp;&emsp; OAuth 2.0 is an authorization framework that enables secure, token-based access to APIs without sharing user credentials
-### 5.1.4 Security Asserting Markup Language (SAML)
+### 5.4 Security Asserting Markup Language (SAML)
 &emsp;&emsp;&emsp; SAML is an open source standard xml based for exchanging authenticated and authorization data between two parties i.e. identity provider and service provider. SAML enables SSO.
 
 
