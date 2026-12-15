@@ -66,8 +66,8 @@ Software Architecture focuses on the high-level structure of a system, including
 ###### &emsp;&emsp;&emsp;&emsp;&emsp; 2.1.2.3.3 Distributed System Patterns
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Saga Pattern - helps us perform a distribute transaction across different microservices and databases\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Command Query Responsibility Segregation (CQRS) Pattern - Useful with high frequency updates that require near real time query capabilities\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Event Sourcing
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Command Query Responsibility Segregation (CQRS) Pattern
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Event Sourcing - In certain  situations we need to know the current state and every previous state that lead to the current state
+
 
 
 
