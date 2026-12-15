@@ -320,7 +320,7 @@ https://github.com/suneelbayya/spring-reactive-gateways
 ## 7. Deployment
 ## 8. 
 ### 8.1 RabbitMQ
-&emsp;&emsp;&emsp; RabbitMQ is the open source implementation of Advanced Messaging Queuing Protocol (AMQP). It provides a robust and flexible messaging platform designed to onteroperate with other messaging systems. Rabbit MQ allows multiple connection channels inside a single TCP connection in order to remove the overhead of opening a large number of TCP connections to the message broker.\
+&emsp;&emsp;&emsp; RabbitMQ is the open source implementation of Advanced Messaging Queuing Protocol (AMQP). It provides a robust and flexible messaging platform designed to onteroperate with other messaging systems. Rabbit MQ allows multiple connection channels inside a single TCP connection in order to remove the overhead of opening a large number of TCP connections to the message broker.
 ### 8.2 Kafka
 ### 8.3 Camunda
 
