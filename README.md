@@ -238,9 +238,9 @@ https://github.com/suneelbayya/Java8Features
 &emsp;&emsp;&emsp; @EnableAutoConfiguration\
 &emsp;&emsp;&emsp; @ComponentScan - All classes in the package\
 https://github.com/suneelbayya/shoppingcartservice \
-https://github.com/suneelbayya/userservice\
-https://github.com/suneelbayya/productservice\
-https://github.com/suneelbayya/supplierservice\
+https://github.com/suneelbayya/userservice \
+https://github.com/suneelbayya/productservice \
+https://github.com/suneelbayya/supplierservice \
 https://github.com/suneelbayya/dashboardservice
 
 ##### 4.1.2.1 Spring Boot Features
