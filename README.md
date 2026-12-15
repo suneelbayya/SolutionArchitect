@@ -337,6 +337,7 @@ https://github.com/suneelbayya/spring-reactive-gateways
   </tr>
 
  </table>
+ 
 ## 5. Security
 ### 5.1 HTTP Vs HTTPS
 &emsp;&emsp;&emsp; HTTP is vulnerable with Men In The Middle Attack (MITM)
