@@ -52,7 +52,6 @@ Software Architecture focuses on the high-level structure of a system, including
 ###### &emsp;&emsp;&emsp;&emsp;&emsp; 2.1.2.3.2 Message Delivery Semantics in Event Driven Architecture
 <table>
   <tr>
-    <th></th>
     <th>At-Most-Once</th>
     <th>At-Least-Once</th>
    <th>Exactly-Once</th>
