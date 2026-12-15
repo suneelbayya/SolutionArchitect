@@ -306,6 +306,19 @@ https://github.com/suneelbayya/spring-reactive-gateways
 ###### 4.1.2.2.6 Java Config Bean
 &emsp;&emsp;&emsp; @Bean - to make an existing third party class available to spring framework (AWSS3Client)
 
+##### 4.1.2.3 JDBC, JPA, Hibernate
+&emsp;&emsp;&emsp; JPA/Hibernate uses JDBC for all database communication. These are an abstraction layer on top of HDBC
+<table>
+
+ <tr>
+    <td>JPA</td>
+    <td>Jakarta Persistence API - Stanadard API for ORM. Only a specification that defines set of interfaces and requires a implementation to be usable</td>
+  </tr>
+    <tr>
+    <td>Hibernate</td>
+    <td>Default implementation of JPA in springboot. A framework for persisting / saving java objects into DB. Hibernate handles all the low level SQL and  provides the Object-to-Relational Mapping (ORM)</td>
+  </tr>
+
 ## 5. Security
 ### 5.1 HTTP Vs HTTPS
 &emsp;&emsp;&emsp; HTTP is vulnerable with Men In The Middle Attack (MITM)
