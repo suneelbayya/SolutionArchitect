@@ -344,7 +344,7 @@ https://github.com/suneelbayya/spring-reactive-gateways
   
   <tr>
     <td>Bindings</td>
-    <td>Poor</td>
+    <td>Rules that exchanges use route messages to queues. May have an optional routing key attribute used by sime exchange types. So the routing key acts like a filter. If a message cannot be routed to any queue (there are no bindings for the exchange it was published to) it is either dropped or returned to the publisher, dependening on the message attributes the publisher has set.</td>
   </tr>
 </table>
 
