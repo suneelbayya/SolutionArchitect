@@ -321,6 +321,33 @@ https://github.com/suneelbayya/spring-reactive-gateways
 ## 8. 
 ### 8.1 RabbitMQ
 &emsp;&emsp;&emsp; RabbitMQ is the open source implementation of Advanced Messaging Queuing Protocol (AMQP). It provides a robust and flexible messaging platform designed to onteroperate with other messaging systems. Rabbit MQ allows multiple connection channels inside a single TCP connection in order to remove the overhead of opening a large number of TCP connections to the message broker.
+<table>
+  <tr>    
+    <th></th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>Exchange</td>
+    <td>Actual AMQP elements where messages are sent at first. Take a message and routes into one or more queues. Routing algorithm decides where to send messages from exchange. Routing algorithms depends on the exchange types and rules called "bindings". Bindings are simply used to bind exchanges to queues for message delivery. Four Exchange types are Direct Exchange, Fanout Exchange, Topic Exchange and Headers Exchange</td>
+  </tr>
+  
+  <tr>
+    <td>Queue</td>
+    <td>Queues are final destinations in RabbitMQ before being received by subscribers. The properties of queues are Name (The name of the queue), Durable (Either persist the queue to the disk or not), Exclusive (Delete the queue if not used anymore) and Auto-Delete (Delete the queue when consumer unsubscribes)</td>
+  </tr>
+  
+  <tr>
+    <td>Topics</td>
+    <td>Topics are simply the "subject" part of the messages. Defined as routing_key for message grouping. Topic exchanges are defined using topics for message delivery.</td>
+  </tr>
+
+  
+  <tr>
+    <td>Bindings</td>
+    <td>Poor</td>
+  </tr>
+</table>
+
 ### 8.2 Kafka
 ### 8.3 Camunda
 
