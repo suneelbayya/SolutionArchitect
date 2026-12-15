@@ -38,6 +38,15 @@ Software Architecture focuses on the high-level structure of a system, including
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Inversion of Control\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Loose Coupling
 
+###### &emsp;&emsp;&emsp;&emsp;&emsp; Use Cases and patterns of Event-Driven Architecture
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Fire and Forget\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Reliable Delivery\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Infinite streams of events\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Anomaly detection or pattern recognition\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Broadcasting\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Buffering
+
+
 
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service-Oriented Architecture
 ##### &emsp;&emsp;&emsp; 2.1.2.5 Clean Architecture
