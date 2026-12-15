@@ -358,6 +358,44 @@ https://github.com/suneelbayya/dashboardservice
 
 ## 6. Cloud
 ### 6.1 Containers
+&emsp;&emsp;&emsp; Containers are light weight, standardized ways of being able to package of application code and its dependencies. Key difference when compared with virtual machines powered by hypervisors is that allocation happens at the OS level. This means that containers can start up faster and they are light weight.
+
+### 6.2 Container Orhestration - Kubernetes
+https://github.com/suneelbayya/kubernetes-practice \
+https://github.com/suneelbayya/VOTING-APPS-DEMO \
+
+&emsp;&emsp;&emsp; Kubernetes is an orchestration tool allowing you to run and manage containers at scale and comes with a host of complexities. In the context of Kubernetes, a pod is just one or more containers, POD is a logical grouping. Kubernetes is - 
+<table>
+
+ <tr>
+    <td>Self-Healing</td>
+    <td>Automatically detects and replaces failed containers</td>
+  </tr>
+  
+  <tr>
+    <td>Autoscaling</td>
+    <td>Supports horizontal pod scaling, vertical pod scaling, and cluster node scaling</td>
+  </tr>
+  
+   <tr>
+    <td>Service Discovery and Networking</td>
+    <td>Kubernetes abstracts this into something called a service. Essentially what you can do is give it a selector and say look pick all the pods with a specific name and call it a service</td>
+  </tr>
+  
+  <tr>
+    <td>Secret Management</td>
+    <td>Securely manages sensitive configuration data</td>
+  </tr>
+  
+  <tr>
+    <td>Automatic rollout</td>
+    <td>Enables controlled application updates with minimal downtime</td>
+  </tr>
+
+ </table>
+
+
+
 
 ## 7. 
 ## 8. 
