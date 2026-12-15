@@ -31,7 +31,7 @@ Software Architecture focuses on the high-level structure of a system, including
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Micro frontends architecture patterns
 
 ##### &emsp;&emsp;&emsp; 2.1.2.3 Event-Driven Architecture
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; An "Event" represents a Fact, Change  or State Change that happens in a system and is always immutable. Unlike a request event, can be stored indefinitely and can be consumed multiple times by different services.\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; An "Event" represents a Fact, Change  or State Change that happens in a system and is always immutable. Unlike a request event, can be stored indefinitely and can be consumed multiple times by different services.
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Request-Response Vs Event Driven\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Synchronous Vs Asynchronous\
