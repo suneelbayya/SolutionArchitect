@@ -477,4 +477,8 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
  </table>
 
+&emsp;&emsp;&emsp;  Camunda 8 introduces a distributed workflow execution model powered by Zeeba, its light weigh workflow engine.
 
+#### 8.3.1 Camunda Components
+
+##### 8.3.1.1 Orchestration Cluster
