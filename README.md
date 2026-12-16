@@ -398,6 +398,10 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
 &emsp;&emsp;&emsp; **Pods** which are deployed and managed by deployments. And then, facilitating access to the pods created by **deployments** using **services**. These are 3 major components working together with Kubernetes master and all the worker nodes to allow you to redefine the devops workflow for deploying your applications into managed k8s service
 
+### 6.3 Helm
+&emsp;&emsp;&emsp; Helm is a package manager for Kubernetes that simplifies application deployment, configuration, dependency and lifecycle managment using reusable packages called Helm Charts
+
+
 ## 7. 
 ## 8. 
 ### 8.1 RabbitMQ
@@ -431,7 +435,46 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
 ### 8.2 Kafka
 ### 8.3 Camunda
+&emsp;&emsp;&emsp; Camunda is an enterprise-grade process orchestration platform that enables organizations to design, automate, execute, and monitor end to end business processes. It uses BPMN and DMN standards to orchestrate workflows, integrate applications and services, automate business decisions, and manage human tasks, enabling greater operational efficiency, scalability and business agility.
 
+<table>
 
+<tr>
+    <th>Feature</th>
+    <th>Camunda 7</th>
+    <th>Camunda 8</th>
+  </tr>
+
+ <tr>
+    <td>Architecture</td>
+    <td>Centralized, monolithic</td>
+    <td>Distributed, cloud-native</td>
+  </tr>
+  
+  <tr>
+    <td>Scalability</td>
+    <td>Limited by database architecture</td>
+    <td>Unlimited horizontal scalability</td>
+  </tr>
+  
+   <tr>
+    <td>Deployment</td>
+    <td>Manual configuration required</td>
+    <td>Simplified with Docker or Helm charts</td>
+  </tr>
+  
+  <tr>
+    <td>Resilence</td>
+    <td>Prone to single points of failure</td>
+    <td>Highly resilient with Kubernetes</td>
+  </tr>
+  
+  <tr>
+    <td>Cloud Support</td>
+    <td>Basic</td>
+    <td>Full cloud-native support</td>
+  </tr>
+
+ </table>
 
 
