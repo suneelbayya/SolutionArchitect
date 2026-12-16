@@ -396,7 +396,7 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
 &emsp;&emsp;&emsp; Kubernetes follows a Control Plane and Worker Node architecture. The Control Plane manages cluster state, scheduling, and orchestration through components such as the API Server, etcd, Scheduler and Control Manager. Worker Nodes execute application workloads using Kubelet, a container runtime, and networking components. Applications run inside Pods, which contain multiple containers, including sidecars. Kubernetes continously reconciles actual cluster state with desired state to provide scalability, resilience and automated recovery.
 
-&emsp;&emsp;&emsp; Pods which are deployed and managed by deployments. And then, facilitating access to the pods created by deployments using services. These are 3 major components working together with Kubernetes master and all the worker nodes to allow you to redefine the devops workflow for deploying your applications into managed k8s service
+&emsp;&emsp;&emsp; **Pods** which are deployed and managed by deployments. And then, facilitating access to the pods created by **deployments** using **services**. These are 3 major components working together with Kubernetes master and all the worker nodes to allow you to redefine the devops workflow for deploying your applications into managed k8s service
 
 ## 7. 
 ## 8. 
