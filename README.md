@@ -362,7 +362,7 @@ https://github.com/suneelbayya/dashboardservice
 
 ### 6.2 Container Orhestration - Kubernetes
 https://github.com/suneelbayya/kubernetes-practice \
-https://github.com/suneelbayya/VOTING-APPS-DEMO \
+https://github.com/suneelbayya/VOTING-APPS-DEMO 
 
 &emsp;&emsp;&emsp; Kubernetes is an orchestration tool allowing you to run and manage containers at scale and comes with a host of complexities. In the context of Kubernetes, a pod is just one or more containers, POD is a logical grouping. Kubernetes is - 
 <table>
@@ -394,7 +394,7 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO \
 
  </table>
 
-
+&emsp;&emsp;&emsp; Kubernetes follows a Control Plane and Worker Node architecture. The Control Plane manages cluster state, scheduling, and orchestration through components such as the API Server, etcd, Scheduler and Control Manager. Worker Nodes execute application workloads using Kubelet, a container runtime, and networking components. Applications run inside Pods, which contain multiple containers, including sidecars. Kubernetes continously reconciles actual cluster state with desired state to provide scalability, resilience and automated recovery.
 
 
 ## 7. 
