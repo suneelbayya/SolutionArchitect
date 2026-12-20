@@ -405,17 +405,17 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 ## 7. Gen AI and AI Agents 
 &emsp;&emsp;&emsp; Gen AI answers questions. AI Agents solve problems. AI agents open up countless possibilities for organizations of every size and sector, but implementing them requires careful consideration of architecture pattern, cost management and operational governance.\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; AI agents offer -\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Open-ended problem solving
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Dynamic decision making
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Open-ended problem solving\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Dynamic decision making\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Complex multistep process where the path forward isn't predetermined
 
 ### 7.1 AI Agents
 #### 7.1.1 Agent design best practices
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Start simple, scale intelligently
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Choose the right model for the job - The key is balancing three factors : capabilities, speed and cost
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Practice modular design : Agent modularity, for example might levergae a composition pattern where
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Prompts are defined in centralized configuration files or libraries
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Tools as discrete resusable modules
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Start simple, scale intelligently \
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Choose the right model for the job - The key is balancing three factors : capabilities, speed and cost\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Practice modular design : Agent modularity, for example might levergae a composition pattern where\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Prompts are defined in centralized configuration files or libraries\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Tools as discrete resusable modules\
 
 ## 8. 
 ### 8.1 RabbitMQ
