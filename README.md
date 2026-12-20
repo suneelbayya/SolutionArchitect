@@ -411,19 +411,19 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
 ### 7.1 AI Agents
 #### 7.1.1 Agent design best practices
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Start simple, scale intelligently \
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Choose the right model for the job - The key is balancing three factors : capabilities, speed and cost\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Practice modular design : Agent modularity, for example might levergae a composition pattern where\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - 1) Start simple, scale intelligently \
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - 2) Choose the right model for the job - The key is balancing three factors : capabilities, speed and cost\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - 3) Practice modular design : Agent modularity, for example might levergae a composition pattern where\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Prompts are defined in centralized configuration files or libraries\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Tools as discrete resusable modules\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; This composite pattern might have seperate modules web search, database queries, email composition, along with prompt templates for different reasoning styles (analytical, creative, technical) or for different roles.\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; As new AI capabilities emerge, a componentized agent architecture offers natural integration points without system-wide refactoring\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Extend capabilities with Agent skills: Agents skills provide a structured way to equip your agents with specialized knowledge, workflows and tool integrations. When to use skills - \
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - 4) Extend capabilities with Agent skills: Agents skills provide a structured way to equip your agents with specialized knowledge, workflows and tool integrations. When to use skills - \
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Domain specific expertise\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Standard workflows your organization has refined\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Specialized tool integrations (databases, APIs, internal systems)\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Industry specific best practices and compliance requirements\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Build observation systems that explain themselves. We need the visibility into prompt chains, model decision paths, retrieval contexts, token consumption and the entire reasoning workflow
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - 5) Build observation systems that explain themselves. We need the visibility into prompt chains, model decision paths, retrieval contexts, token consumption and the entire reasoning workflow
 
 
 ## 8. 
