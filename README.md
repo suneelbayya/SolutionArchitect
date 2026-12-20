@@ -416,6 +416,15 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Practice modular design : Agent modularity, for example might levergae a composition pattern where\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Prompts are defined in centralized configuration files or libraries\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Tools as discrete resusable modules\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; This composite pattern might have seperate modules web search, database queries, email composition, along with prompt templates for different reasoning styles (analytical, creative, technical) or for different roles.\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; As new AI capabilities emerge, a componentized agent architecture offers natural integration points without system-wide refactoring\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Extend capabilities with Agent skills: Agents skills provide a structured way to equip your agents with specialized knowledge, workflows and tool integrations. When to use skills - \
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Domain specific expertise\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Standard workflows your organization has refined\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Specialized tool integrations (databases, APIs, internal systems)\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Industry specific best practices and compliance requirements\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Build observation systems that explain themselves. We need the visibility into prompt chains, model decision paths, retrieval contexts, token consumption and the entire reasoning workflow
+
 
 ## 8. 
 ### 8.1 RabbitMQ
