@@ -430,16 +430,17 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
   <tr>
     <td>Single Agent System</td>
     <td>An AI powered agent operates in a continous loop: perceive the environment, decide next step and act to accomplish a goal</td>
-   <td>The core components of a Single Agent System include: An AI model that serves as the reasoning engine. A prompt that defines the agents roles and responsibilities. A tool kit of integrations that enable the agent to interact with external system and perform specific functions. Skills also provide additional layer of capability equipping agents with specialized domain knowledge, workflows and best practices that extend beyond their base training</td>
+   <td>Architecuture overview: The core components of a Single Agent System include: An AI model that serves as the reasoning engine. A prompt that defines the agents roles and responsibilities. A tool kit of integrations that enable the agent to interact with external system and perform specific functions. Skills also provide additional layer of capability equipping agents with specialized domain knowledge, workflows and best practices that extend beyond their base training</td>
    <td>When to use: Single agents excel when tackling open ended problems where the path forward is not clear</td>
    <td>When to avoid: when you need to get the perfect answer on the first try, 100% of the time</td>
   </tr>
   
   <tr>
-    <td>Queue</td>
-    <td>Queues are final destinations in RabbitMQ before being received by subscribers. The properties of queues are Name (The name of the queue), Durable (Either persist the queue to the disk or not), Exclusive (Delete the queue if not used anymore) and Auto-Delete (Delete the queue when consumer unsubscribes)</td>
-   <td></td>
-   <td></td>
+    <td>Multi-agent systems</td>
+    <td>Rather than one AI model handling everything tasks are decomposed, distributed, and executed across multiple agents, often with distinct expertise for specific type of queries</td>
+   <td>Architecture overview: Multiple agents with specialized capabilities work towards common goals. This might involve orchestrators delegating to specialists or hierarchial structures where senior agents manage sub agents. Communication happens directly between agents through shared memory and message queues that coordinate their efforts. Agent skills can also be strategically distributed across agents to create deep specialization</td>
+   <td>When to use: Tasks involve open ended problem where it is difficult to predict the steps in advance and require the flexibility to pivot or explore tangential connections as the invetigation unfolds. You need specialized expertise that would overhelm a generalist agent, research shows single agents fall off sharply when there are two or more distractor domains. Problems demand broad based queries that involve pursuing multiple indenpendent direction simultaneously where parallel processing provides substantial performance gains</td>
+   <td>when to avoid:</td>
    <td></td>
   </tr>
 
