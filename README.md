@@ -404,7 +404,7 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
 ## 7. Gen AI and AI Agents 
 &emsp;&emsp;&emsp; Gen AI answers questions. AI Agents solve problems.\
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; AI agents offer -
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; AI agents offer -\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Open-ended problem solving
 
 
