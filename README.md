@@ -441,7 +441,6 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
    <td>Architecture overview: Multiple agents with specialized capabilities work towards common goals. This might involve orchestrators delegating to specialists or hierarchial structures where senior agents manage sub agents. Communication happens directly between agents through shared memory and message queues that coordinate their efforts. Agent skills can also be strategically distributed across agents to create deep specialization</td>
    <td>When to use: Tasks involve open ended problem where it is difficult to predict the steps in advance and require the flexibility to pivot or explore tangential connections as the invetigation unfolds. You need specialized expertise that would overhelm a generalist agent, research shows single agents fall off sharply when there are two or more distractor domains. Problems demand broad based queries that involve pursuing multiple indenpendent direction simultaneously where parallel processing provides substantial performance gains</td>
    <td>when to avoid:</td>
-   <td></td>
   </tr>
 
 </table>
