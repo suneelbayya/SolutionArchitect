@@ -403,10 +403,10 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
 
 ## 7. Gen AI and AI Agents 
-https://github.com/suneelbayya/langchain-searchagent
-https://github.com/suneelbayya/langchain-project-helloworld
-https://github.com/suneelbayya/modelcontextserver
-https://github.com/suneelbayya/mcpclient
+https://github.com/suneelbayya/langchain-searchagent\
+https://github.com/suneelbayya/langchain-project-helloworld\
+https://github.com/suneelbayya/modelcontextserver\
+https://github.com/suneelbayya/mcpclient\
 
 &emsp;&emsp;&emsp; Gen AI answers questions. AI Agents solve problems. AI agents open up countless possibilities for organizations of every size and sector, but implementing them requires careful consideration of architecture pattern, cost management and operational governance.\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; AI agents offer -\
@@ -495,10 +495,10 @@ https://github.com/suneelbayya/mcpclient
 
 ### 8.2 Kafka
 ### 8.3 Camunda
-https://github.com/suneelbayya/camunda8.zeebeclient.springboot
-https://github.com/suneelbayya/camunda8.modeler.bpmndmn
-https://github.com/suneelbayya/camunda8.orchestrationrestapi.consumers
-https://github.com/suneelbayya/camundapractice
+https://github.com/suneelbayya/camunda8.zeebeclient.springboot\
+https://github.com/suneelbayya/camunda8.modeler.bpmndmn\
+https://github.com/suneelbayya/camunda8.orchestrationrestapi.consumers\
+https://github.com/suneelbayya/camundapractice\
 
 
 &emsp;&emsp;&emsp; Camunda is an enterprise-grade process orchestration platform that enables organizations to design, automate, execute, and monitor end to end business processes. It uses BPMN and DMN standards to orchestrate workflows, integrate applications and services, automate business decisions, and manage human tasks, enabling greater operational efficiency, scalability and business agility.
