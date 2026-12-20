@@ -425,6 +425,25 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Industry specific best practices and compliance requirements\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - 5) Build observation systems that explain themselves. We need the visibility into prompt chains, model decision paths, retrieval contexts, token consumption and the entire reasoning workflow
 
+#### 7.1.1 Agent Architecture Patterns
+<table>
+  <tr>
+    <td>Single Agent System</td>
+    <td>An AI powered agent operates in a continous loop: perceive the environment, decide next step and act to accomplish a goal</td>
+   <td>The core components of a Single Agent System include: An AI model that serves as the reasoning engine. A prompt that defines the agents roles and responsibilities. A tool kit of integrations that enable the agent to interact with external system and perform specific functions. Skills also provide additional layer of capability equipping agents with specialized domain knowledge, workflows and best practices that extend beyond their base training</td>
+   <td>When to use: Single agents excel when tackling open ended problems where the path forward is not clear</td>
+   <td>When to avoid: when you need to get the perfect answer on the first try, 100% of the time</td>
+  </tr>
+  
+  <tr>
+    <td>Queue</td>
+    <td>Queues are final destinations in RabbitMQ before being received by subscribers. The properties of queues are Name (The name of the queue), Durable (Either persist the queue to the disk or not), Exclusive (Delete the queue if not used anymore) and Auto-Delete (Delete the queue when consumer unsubscribes)</td>
+   <td></td>
+   <td></td>
+   <td></td>
+  </tr>
+
+</table>
 
 ## 8. 
 ### 8.1 RabbitMQ
