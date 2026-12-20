@@ -403,6 +403,11 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
 
 ## 7. Gen AI and AI Agents 
+https://github.com/suneelbayya/langchain-searchagent
+https://github.com/suneelbayya/langchain-project-helloworld
+https://github.com/suneelbayya/modelcontextserver
+https://github.com/suneelbayya/mcpclient
+
 &emsp;&emsp;&emsp; Gen AI answers questions. AI Agents solve problems. AI agents open up countless possibilities for organizations of every size and sector, but implementing them requires careful consideration of architecture pattern, cost management and operational governance.\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; AI agents offer -\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Open-ended problem solving\
@@ -445,6 +450,19 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
 </table>
 
+##### 7.1.1.1 Multi-agent architecture patterns
+&emsp;&emsp;&emsp; Multi agent system organize around two fundamental concepts
+<table>
+ <tr>
+  <td>Centralized Systems</td>
+  <td>Employ hierarchial patterns where a central supervisor intelligently delegate tasks to specialized agents, creating clear chain of responsibility that mirror effective human organizational structures. These hierarchial systems are known by various names such as supervisory, orchestrator or routing patterns</td>
+ </tr>
+ <tr>
+  <td>Collaborative Systems</td>
+  <td></td>
+ </tr>
+</table>
+
 ## 8. 
 ### 8.1 RabbitMQ
 &emsp;&emsp;&emsp; RabbitMQ is the open source implementation of Advanced Messaging Queuing Protocol (AMQP). It provides a robust and flexible messaging platform designed to onteroperate with other messaging systems. Rabbit MQ allows multiple connection channels inside a single TCP connection in order to remove the overhead of opening a large number of TCP connections to the message broker.
@@ -477,6 +495,12 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 
 ### 8.2 Kafka
 ### 8.3 Camunda
+https://github.com/suneelbayya/camunda8.zeebeclient.springboot
+https://github.com/suneelbayya/camunda8.modeler.bpmndmn
+https://github.com/suneelbayya/camunda8.orchestrationrestapi.consumers
+https://github.com/suneelbayya/camundapractice
+
+
 &emsp;&emsp;&emsp; Camunda is an enterprise-grade process orchestration platform that enables organizations to design, automate, execute, and monitor end to end business processes. It uses BPMN and DMN standards to orchestrate workflows, integrate applications and services, automate business decisions, and manage human tasks, enabling greater operational efficiency, scalability and business agility.
 
 <table>
