@@ -402,7 +402,12 @@ https://github.com/suneelbayya/VOTING-APPS-DEMO
 &emsp;&emsp;&emsp; Helm is a package manager for Kubernetes that simplifies application deployment, configuration, dependency and lifecycle managment using reusable packages called Helm Charts
 
 
-## 7. 
+## 7. Gen AI and AI Agents 
+&emsp;&emsp;&emsp; Gen AI answers questions. AI Agents solve problems.
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; AI agents offer -
+- Open-ended problem solving
+
+
 ## 8. 
 ### 8.1 RabbitMQ
 &emsp;&emsp;&emsp; RabbitMQ is the open source implementation of Advanced Messaging Queuing Protocol (AMQP). It provides a robust and flexible messaging platform designed to onteroperate with other messaging systems. Rabbit MQ allows multiple connection channels inside a single TCP connection in order to remove the overhead of opening a large number of TCP connections to the message broker.
