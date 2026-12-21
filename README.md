@@ -475,7 +475,7 @@ https://github.com/suneelbayya/mcpclient \
  </tr>
 </table>
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Supporting centralized and decentralized architecture patterns are agentic workflows, which provide structured orchestration for multistep process, defining the sequence and conditions under which agents execute taks across distributed environments. The core distinction lies in their coordination philosophy : Centralized versus distributed autonomy versus structured orchestration. Organizations frequently combine these patterns to create robust, scalable solutions that match their specific business requirements.
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Supporting centralized and decentralized architecture patterns are agentic workflows, which provide structured orchestration for multistep process, defining the sequence and conditions under which agents execute taks across distributed environments. The core distinction lies in their coordination philosophy : Centralized versus distributed autonomy versus structured orchestration. Organizations frequently combine these patterns to create robust, scalable solutions that match their specific business requirements. \
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Agentic Workflows - These define the structure of how agents operate, including how they communicate, handoff tasks, and collaborate towards shared objectives. Unlike the dynamic behavior of individual agents, workflows are predefined and static
 
 ## 8. 
