@@ -455,7 +455,11 @@ https://github.com/suneelbayya/mcpclient \
 <table>
  <tr>
   <td>Centralized Systems</td>
-  <td>Employ hierarchial patterns where a central supervisor intelligently delegate tasks to specialized agents, creating clear chain of responsibility that mirror effective human organizational structures. These hierarchial systems are known by various names such as supervisory, orchestrator or routing patterns</td>
+  <td>Employ hierarchial patterns where a central supervisor intelligently delegate tasks to specialized agents, creating clear chain of responsibility that mirror effective human organizational structures. These hierarchial systems are known by various names such as supervisory, orchestrator or routing patterns. In Hierarchial or Supervisory systems, supervisor agents analyzes incoming requests, routes them to appropriate specialistss and synthesizes responses, creating a clear chain of responsibility that scales effectively with organizational complexity. In this systems, individual sub agents are treated as tools, where a supervisor agent uses a tool calling model to decide which agent tools to invoke</td>
+  <td>Implementation variations differ in how they balance coordination overhead with response quality. 
+  - Full Orchestration\
+  - Routing focussed\
+  - Hybrid coordination</td>
  </tr>
  <tr>
   <td>Collaborative Systems</td>
