@@ -456,9 +456,9 @@ https://github.com/suneelbayya/mcpclient \
  <tr>
   <td>Centralized Systems</td>
   <td>Employ hierarchial patterns where a central supervisor intelligently delegate tasks to specialized agents, creating clear chain of responsibility that mirror effective human organizational structures. These hierarchial systems are known by various names such as supervisory, orchestrator or routing patterns. In Hierarchial or Supervisory systems, supervisor agents analyzes incoming requests, routes them to appropriate specialistss and synthesizes responses, creating a clear chain of responsibility that scales effectively with organizational complexity. In this systems, individual sub agents are treated as tools, where a supervisor agent uses a tool calling model to decide which agent tools to invoke</td>
-  <td>Implementation variations differ in how they balance coordination overhead with response quality. 
-  - Full Orchestration\
-  - Routing focussed\
+  <td>Implementation variations differ in how they balance coordination overhead with response quality. \
+  - Full Orchestration \
+  - Routing focussed \
   - Hybrid coordination</td>
  </tr>
  <tr>
@@ -502,7 +502,7 @@ https://github.com/suneelbayya/mcpclient \
 https://github.com/suneelbayya/camunda8.zeebeclient.springboot \
 https://github.com/suneelbayya/camunda8.modeler.bpmndmn \
 https://github.com/suneelbayya/camunda8.orchestrationrestapi.consumers \
-https://github.com/suneelbayya/camundapractice \
+https://github.com/suneelbayya/camundapractice 
 
 
 &emsp;&emsp;&emsp; Camunda is an enterprise-grade process orchestration platform that enables organizations to design, automate, execute, and monitor end to end business processes. It uses BPMN and DMN standards to orchestrate workflows, integrate applications and services, automate business decisions, and manage human tasks, enabling greater operational efficiency, scalability and business agility.
