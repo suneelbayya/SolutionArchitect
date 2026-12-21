@@ -461,10 +461,17 @@ https://github.com/suneelbayya/mcpclient \
   2. Routing focussed - Implementations specialize in delegation decisions, potentially handing off user communication to specialist agents
   3. Hybrid coordination - Approaches selectively involve supervisors based on task complexity
   </td>
+  <td>Key Challenge : context management : The context complexity manifests as context window overflow , degraded reasoning performance, and coordination failures between agents. Successful implementations need solid context management strategies. Context editing - automatically clears stale tool calls and results when you approach token limits while keeping conversation flow intact, and memory tools let your agents store and retrieve information outside the context window through file based systems that persist across sessions. You should also consider having your tools include pagination, range selection, filtering and truncation with sensible defaults, capping responses at mangeable sizes to prevent context exhaustion</td>
  </tr>
  <tr>
   <td>Collaborative Systems</td>
-  <td></td>
+  <td>Collaborative patterns emphasize peer to peer interaction where agents communicate directly, negotiate roles dynamically, and collectively solve complex problem through distributed intelligence. The key differentiator is that coordination emerges from agent interactions rather than being imposed by a central authority</td>
+  <td>Implementation variations differ in how agents coordinate and share context. 
+  1. Group Chat Orchestration - enables multiple agents to solve problems, make decisions, or validate work by participating in a shared conversation thread where they collaborate through discussion
+  2. Event driven coordination - uses events as shared language, acting as structural updates that enable agents to interpret instructions, share context and coordinate tasks
+  3. Blackboard architectures - provides shared knowledge repositories where all agents can read from and write to a central knowledge repository acting as collective memory 
+  </td>
+  <td>Key challenge : communication complexity and emergent behavior unpredictability. Frequent communication between agents leads to increased computational costs and complexity, while multi-agent have emergent behaviors that arise without specific programming where small changes can unpredictably affect how agents behvae.</td>
  </tr>
 </table>
 
