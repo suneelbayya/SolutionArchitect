@@ -408,6 +408,47 @@ https://github.com/suneelbayya/langchain-project-helloworld \
 https://github.com/suneelbayya/modelcontextserver \
 https://github.com/suneelbayya/mcpclient \
 
+&emsp;&emsp;&emsp; Generative AI refers to AI systems that can create new content rather than just analyzing existing data. Three pillars that made Gen AI possibles - \
+<table>
+ <tr>
+  <td>Algorithms</td>
+  <td>Tranformer architecture revolutionized processing of long text passages.</td>
+ </tr>
+ <tr>
+  <td>Data explosion</td>
+  <td>Explosion of digital data (website, code repositories, and other text provided raw material for training Gen AI systems</td>
+ </tr>
+ <tr>
+  <td>Computing power</td>
+  <td>Massive increases in computational power (chips like GPUs) made it possible to train these models on all the data</td>
+ </tr>
+</table>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; How Gen AI works - \
+<table>
+ <tr>
+  <td>Pre-training</td>
+  <td>Models analyze billions of text examples, learning to predict what comes next.</td>
+ </tr>
+ <tr>
+  <td>Fine-tuning</td>
+  <td>Models are refined to follow instructions, be helpful and avoid harmful text</td>
+ </tr>
+ <tr>
+  <td>Deployment</td>
+  <td>Users provide prompts, and the model generates responses based on the prompts and patterns it learned during the training</td>
+ </tr>
+</table>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; -
+<table>
+ <tr>
+  <th>Key capabilities</th>
+  <th>Current limitations</th>
+ </tr>
+ <tr>
+  <td>Versatile language skills. General purpose abilities. Learning from examples. Connecting to external tools and data.</td>
+  <td>Knowledge cutoff fate. Potential inaccuracies (hallucinations), Context window constraints, Challenges with complex reasoning and math.</td>
+ </tr>
+</table>
 &emsp;&emsp;&emsp; Gen AI answers questions. AI Agents solve problems. AI agents open up countless possibilities for organizations of every size and sector, but implementing them requires careful consideration of architecture pattern, cost management and operational governance.\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; AI agents offer -\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Open-ended problem solving\
