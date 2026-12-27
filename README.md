@@ -476,7 +476,43 @@ https://github.com/suneelbayya/mcpclient \
 </table>
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Supporting centralized and decentralized architecture patterns are agentic workflows, which provide structured orchestration for multistep process, defining the sequence and conditions under which agents execute taks across distributed environments. The core distinction lies in their coordination philosophy : Centralized versus distributed autonomy versus structured orchestration. Organizations frequently combine these patterns to create robust, scalable solutions that match their specific business requirements. \
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Agentic Workflows - These define the structure of how agents operate, including how they communicate, handoff tasks, and collaborate towards shared objectives. Unlike the dynamic behavior of individual agents, workflows are predefined and static
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Agentic Workflows - These define the structure of how agents operate, including how they communicate, handoff tasks, and collaborate towards shared objectives. Unlike the dynamic behavior of individual agents, workflows are predefined and static. \
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; The agent workflow patterns are Sequential workflows, Parallel workflows and Evaluator-Optimizer workflows. The emerging agent workflow patterns are Agent pattern (Dynamic agent generation) and Network or peer-to-peer systems
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Decision framework : The critical challenge is selecting the right approach for specific constraints: budget, timeline, complexity and risk tolerance
+<table>
+ <tr>
+ <td>What level of control do you need ?</td>
+ <td>High Control Requirements : Regulatory compliance, financial transactions, safety-critical operations. Start with single agents or sequential workflows
+ Moderate Control Requirement : Customer support, content creation, data analysis. Consider hierarchial multi-agent systems. Low Control Requirements : Research, brainsorming, complex analysis. Collaborative multi-agent systems become viable</td>
+ </tr>
+ <tr>
+  <td>
+   How complex is your problem ?
+  </td>
+  <td>
+   Single domain problems : answering product questions, processing returns, generating reports. Single agents handles these efficiently.
+   Multi-domain but predictable problems : Employee onboarding, compliance workflows, standard analysis tasks. Sequential or parallel workflows.
+   Complex, open-ended problems : Strategic analysis, research projects, system troubleshooting - Multi agent architecture
+  </td>
+ </tr>
+ <tr>
+  <td>What are your resource constraints ? </td>
+  <td>Limited budget or tokens : Single agents or carefully designed parallel workflows.
+  Time-to-market pressure : Start with single agents, plan an evaluation path. 
+  Long term strategic initiative : Design for modular evaluation.</td>
+ </tr>
+ <tr>
+  <td>Do you need a domain expertise ?</td>
+  <td>Single domain with established workflows : Single agent with specialized skills. 
+  Multiple distinct domains requiring coordination : Multi agent systems with specialized skills</td>
+ </tr>
+</table>
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Common hybrid patterns -
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Hierarchial systems with parallel processing
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Sequential workflows with dynamic routing
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Single agent with multi-agent escalation
 
 ## 8. 
 ### 8.1 RabbitMQ
