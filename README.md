@@ -45,8 +45,40 @@ Software Architecture focuses on the high-level structure of a system, including
   <td>With microservices, every service handles a well defined business capability. Motivation : quick development (single team for a service) and well defined boundaries</td>
  </tr>
  <tr>
-  <td>products not projects</td>
-  <td>The goal is the deliver a working product (unlike a project where code is delivered).</td>
+  <td>Products not projects</td>
+  <td>The goal is the deliver a working product (unlike a project where code is delivered). A product needs ongoing support and requires close relationship with the customer. The team is responsible for the microservice after the delivery too. Motivation : Increase customers satisfaction, change developer mindset</td>
+ </tr>
+ <tr>
+  <td>Smart Endpoints and Dumb pipes</td>
+  <td>Microservices systems uses dumb pipes - simple protocols. Strive to use what the web already offers. Usually REST API, the simplest API in existence. Motivation : Accelerate development, make the app easier to maintain. Direct connections between services not a good idea. Better use discovery service or a gateway. More protocols like GraphQL, gRPC</td>
+ </tr>
+ <tr>
+  <td>Decentralized Governance</td>
+  <td>Each team mekes its own decisions on the dev platform to use, databse etc. Motivation: Enables making the optimized technological decisions for specific service</td>
+ </tr>
+ <tr>
+  <td>
+   Decentralized Data Management
+  </td>
+  <td>
+   With microservices, each service has own database. Motivation : Right tool for the right task - having the right DB is important. Encourages isolation. Most Controversial attribute of microservices is raise probles such as distributed transactions, data duplication, etc.,
+  </td>
+ </tr>
+ <tr>
+  <td>
+   Infrastructure Automation
+  </td>
+  <td>
+   For microservices, automation is essential. SHort deployment cycles are a must. Deployment cannot be done manually. There are lot of automation tools (Jenkins, Gitlab). Motivation: Short deployment cycles
+  </td>
+ </tr>
+ <tr>
+  <td>Design for failure</td>
+  <td>With mocroservices, there are a lots of processes and a lot of network. THe code must assume failure can happen and handle it gracefully. Excessive logging and monitoring should be in place. Motivation : Increase systems reliability</td>
+ </tr>
+ <tr>
+  <td>Evolutionary Design</td>
+  <td></td>
  </tr>
 </table>
 
