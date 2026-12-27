@@ -75,7 +75,23 @@ Circuit Breaker, Retry, Fallback, and Idempotency are resilence and reliability 
 
 
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service-Oriented Architecture
-##### &emsp;&emsp;&emsp; 2.1.2.5 Clean Architecture
+##### &emsp;&emsp;&emsp; 2.1.2.5 Monolithic Architecture
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; All software components are executed in a single process. No distribution of any kind. Monoliths are often silos and do not expose ways to share data and functionality
+
+<table>
+ <tr>
+  <th>
+   Pros
+  </th>
+  <th>
+   Cons
+  </th>
+ </tr>
+<tr>
+ <td> Easier to design (No network, No messaging mechanism, No queues, No cross processor debugging). Performance (No network hops, no serialization and deserialization layers, all calls are in process) </td>
+ <td>Single technology platform. Need to upgrade the whole app. Inflexible deployment (whole app needs deployment). Ineffiecient compute resources (CPU, RAM). Codebase is large and complex. Organizations scalability and System Scalability</td>
+</tr>
+</table>
 
 #### &emsp;&emsp; 2.1.2 System Architecture
 
