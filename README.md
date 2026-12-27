@@ -30,6 +30,26 @@ Software Architecture focuses on the high-level structure of a system, including
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Structured autonomy for development teams\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; Micro frontends architecture patterns
 
+##### &emsp;&emsp;&emsp;&emsp; 2.1.2.2.2 Microservices - Characteristics of microservices
+<table>
+ <tr>
+  <td>
+   Componentization via services : modularity can be acheived
+  </td>
+  <td>
+   Libraries - called directly within the process. Services - called by out-of-the-process mechanism (Web API, RPC). Using services instead of libraries makes our component - have independent deployment and well defined interface
+  </td>
+   </tr>
+ <tr>
+  <td>Organized around business capabilities</td>
+  <td>With microservices, every service handles a well defined business capability. Motivation : quick development (single team for a service) and well defined boundaries</td>
+ </tr>
+ <tr>
+  <td>products not projects</td>
+  <td>The goal is the deliver a working product (unlike a project where code is delivered).</td>
+ </tr>
+</table>
+
 ##### &emsp;&emsp;&emsp; 2.1.2.3 Event-Driven Architecture
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; An "Event" represents a Fact, Change  or State Change that happens in a system and is always immutable. Unlike a request event, can be stored indefinitely and can be consumed multiple times by different services.
 
@@ -75,6 +95,22 @@ Circuit Breaker, Retry, Fallback, and Idempotency are resilence and reliability 
 
 
 ##### &emsp;&emsp;&emsp; 2.1.2.4 Service-Oriented Architecture
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; App is built from the ground of sharing capability usually using a well defined API and the way to communicate with that API is by consuming services metadata. With SOA, every service advertises it capabilities and the way to consume them using a well defined metadata file (implemented using SOAP and WSDL). ESB claims to provide all of the cross cutting concerns of SOA based apps from authorization, authentication, routing, validation, monitoring etc.,
+<table>
+ <tr>
+  <th>
+   Pros
+  </th>
+  <th>
+   Cons
+  </th>
+ </tr>
+<tr>
+ <td> Sharing data and functionality. Polygot between services </td>
+ <td>ESB is complex and expensive. Very difficult to maintain ws-* protocol (inter-service communication is complicated and difficult to maintain).</td>
+</tr>
+</table>
+
 ##### &emsp;&emsp;&emsp; 2.1.2.5 Monolithic Architecture
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; All software components are executed in a single process. No distribution of any kind. Monoliths are often silos and do not expose ways to share data and functionality
 
